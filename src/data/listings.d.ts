@@ -1,0 +1,33 @@
+export type City = 'Hyderabad' | 'Pune' | 'Bangalore';
+export type Furnishing = 'Furnished' | 'Semi-furnished' | 'Unfurnished';
+export type RentalPlan = {
+    bhk: number;
+    furnishing: Furnishing;
+    rent: number;
+    area: number;
+    suggestedOccupants: number;
+};
+export type Listing = {
+    id: string;
+    city: City;
+    title: string;
+    neighborhood: string;
+    rent: number;
+    beds: number;
+    baths: number;
+    area: number;
+    furnished: boolean;
+    commute: number;
+    distance: number;
+    score: number;
+    image: string;
+    amenities: string[];
+    tags: string[];
+    description: string;
+    safety: 'High' | 'Good' | 'Moderate';
+    verified: boolean;
+    lat: number;
+    lng: number;
+    plans: RentalPlan[];
+};
+export declare const listings: Listing[];
